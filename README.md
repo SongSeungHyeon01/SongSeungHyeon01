@@ -8,7 +8,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Language: Python, JavaScript. Backend: FastAPI, Hono. Database: PostgreSQL, SQLite. Search / AI: OpenSearch, Chroma, Claude API. Tools: Docker, GitHub Actions, Electron">
+  <img src="assets/stack-light.svg" width="100%" alt="Language: Python, JavaScript. Backend: FastAPI, Hono, PostgreSQL, SQLite. Frontend: React, Electron. AI: OpenSearch, Chroma, Claude API. DevOps: Docker, GitHub Actions">
 </picture>
 
 ## Main Projects
