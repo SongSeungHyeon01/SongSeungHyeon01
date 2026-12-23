@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" role="img" aria-label="백엔드 개발자 송승현. 문서를 읽고, 찾고, 근거로 답하는 서버를 만듭니다">
+  <style>
+    text { font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  </style>
+  <defs><clipPath id="c"><rect width="840" height="260" rx="14"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="840" height="260" fill="#14264a"/>
+    <text x="44" y="78" font-size="24" font-weight="600" fill="#ffe45c">백엔드 개발자</text>
+    <text x="42" y="146" font-size="62" font-weight="700" letter-spacing="-1.5" fill="#fff">송승현</text>
+    <text x="44" y="192" font-size="21" fill="#cbd4e6">문서를 읽고, 찾고,</text>
+    <text x="44" y="222" font-size="21" fill="#cbd4e6">근거로 답하는 서버를 만듭니다</text>
+    <g transform="translate(500 44)">
+      <rect width="292" height="250" rx="12" fill="#fff"/>
+      <rect x="24" y="26" width="112" height="14" rx="4" fill="#14264a"/>
+      <g fill="#d5dae3">
+        <rect x="24" y="60" width="244" height="10" rx="3"/>
+        <rect x="24" y="82" width="214" height="10" rx="3"/>
+        <rect x="24" y="150" width="244" height="10" rx="3"/>
+        <rect x="24" y="172" width="186" height="10" rx="3"/>
+        <rect x="24" y="194" width="228" height="10" rx="3"/>
+      </g>
+      <rect x="18" y="103" width="236" height="34" rx="3" fill="#ffe45c"/>
+      <rect x="26" y="115" width="220" height="10" rx="3" fill="#14264a"/>
+    </g>
+  </g>
+</svg>
