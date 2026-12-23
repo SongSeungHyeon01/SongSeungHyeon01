@@ -5,10 +5,10 @@
 ## Tech Stack
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tech-stack-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/tech-stack-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
-  <img src="assets/tech-stack-light.svg" width="100%" alt="Language: Python, JavaScript. Backend: FastAPI, Hono, PostgreSQL, SQLite. Frontend: React, Electron. AI: OpenSearch, Chroma, Claude API. DevOps: Docker, GitHub Actions">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/skills-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" width="100%" alt="Language: Python, Java, JavaScript. Backend: FastAPI, Hono, PostgreSQL, SQLite. Frontend: React, Electron. AI: OpenSearch, Chroma, Claude API. DevOps: Docker, GitHub Actions">
 </picture>
 
 ## Main Projects
