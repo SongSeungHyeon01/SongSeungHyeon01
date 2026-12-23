@@ -1,8 +1,15 @@
-<img src="assets/window.svg" width="100%" alt="백엔드 개발자 송승현. 문서를 읽고, 찾고, 근거로 답하는 서버를 만듭니다">
-
-문서 수집과 파싱, 검색, 답변 검증을 주로 만들고, 필요한 도구는 직접 만들어 씁니다.
+백엔드 개발자 송승현입니다. 문서 수집과 파싱, 검색, 답변 검증을 주로 만들고, 필요한 도구는 직접 만들어 씁니다.
 
 **[포트폴리오 사이트에서 화면과 자세한 설명 보기](https://songseunghyeon01.github.io/)**
+
+## Tech Stack
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Python, JavaScript, FastAPI, Hono, PostgreSQL, SQLite, OpenSearch, Chroma, Claude API, Docker, GitHub Actions, Electron">
+</picture>
 
 ## Main Projects
 
@@ -79,15 +86,6 @@
 </td>
 </tr>
 </table>
-
-## Tech Stack
-
-| 분야 | 기술 |
-| :--- | :--- |
-| **Language** | `Python` `JavaScript` |
-| **Backend** | `FastAPI` `Hono` `PostgreSQL` `SQLite` |
-| **Search, AI** | `OpenSearch` `Chroma` `KURE-v1` `Claude API` |
-| **Tools** | `Docker` `GitHub Actions` `Electron` |
 
 ## Sub Projects
 
