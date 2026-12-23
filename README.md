@@ -2,17 +2,20 @@
 
 2026년
 
-- ✔️ `5월 ~ 7월` **[Knowledge Hub](https://github.com/SongSeungHyeon01/Knowledge-Hub)** - 내용으로 찾는 사내 문서 검색 (4인 팀 팀장, 기업 연계)
+- ✔️ `5월 ~ 7월` **[Knowledge Hub](https://github.com/SongSeungHyeon01/Knowledge-Hub)** - 내용으로 찾는 사내 문서 검색 (4인 팀 팀장)<br>
+  아산 AX 글로벌 인재양성 프로그램 기업 연계 과제
   - HWP, DOCX, PPTX, XLSX를 Markdown으로 바꾸는 문서 파서 개발
   - Google 로그인, 부서별 열람 권한, 관리자 화면, 자동 백업
   - 파일명 검색과 유사 검색 분리, PR 검수
   - `Python` `FastAPI` `PostgreSQL`
-- ✔️ `9월 ~ 12월` **[물어봐 캠퍼스](https://github.com/SongSeungHyeon01/campus-sllm)** - 학교 자료만 근거로 답하는 캠퍼스 Q&A (2인 팀 조장)
+- ✔️ `9월 ~ 12월` **[물어봐 캠퍼스](https://github.com/SongSeungHyeon01/campus-sllm)** - 학교 자료만 근거로 답하는 캠퍼스 Q&A (2인 팀 조장)<br>
+  유원대학교 캡스톤디자인
   - 학교 홈페이지 자료 수집, 첨부 파일 본문 추출, 매일 자동 갱신
   - 검색부터 숫자 검증, 출처 표시까지 답변 과정 7단계 개발
   - 한국어 모델 13종 비교와 선정, 서버 운영
   - `Python` `FastAPI` `Chroma` `SQLite`
-- ✔️ `11월` **[트립버짓](https://github.com/Hanatour-AI-290/hanatour-290-app)** - 영수증 사진과 말 한마디로 나눠 내는 여행 가계부 (팀, SVC Seoul AI 해커톤)
+- ✔️ `11월` **[트립버짓](https://github.com/Hanatour-AI-290/hanatour-290-app)** - 영수증 사진과 말 한마디로 나눠 내는 여행 가계부 (팀)<br>
+  2026 SVC Seoul AI 해커톤 하나투어 트랙
   - 정산, 지갑, 예산 계산 규칙과 API 개발
   - 영수증을 줄 단위로 읽고 나눌 사람을 정하는 AI, 금액 검사 후 다시 읽기
   - `JavaScript` `Hono` `Claude API`
