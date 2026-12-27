@@ -1,5 +1,3 @@
-문서 검색과 RAG를 만드는 백엔드 개발자입니다.
-
 **[포트폴리오 보기](https://songseunghyeon01.github.io/)**
 
 ## Tech Stack
